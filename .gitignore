@@ -1,0 +1,7 @@
+wordpress/
+assets/
+agents/
+pyCode/
+.claude/
+.DS_Store
+*.DS_Store

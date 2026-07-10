@@ -1,0 +1,195 @@
+/* AIClvrColabs utility classes — supports the card/pill/badge system from PRD Section 13/17 */
+html {
+	scroll-behavior: smooth;
+}
+@media (prefers-reduced-motion: reduce) {
+	html {
+		scroll-behavior: auto;
+	}
+}
+.aiclvr-card {
+	background: #fff;
+	border-radius: 16px;
+	padding: 32px;
+	box-shadow: 0 2px 8px rgba(27,36,48,0.08);
+	height: 100%;
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.aiclvr-card:hover {
+	transform: translateY(-4px);
+	box-shadow: 0 8px 24px rgba(27,36,48,0.14);
+}
+.aiclvr-card-stack {
+	transition: box-shadow 0.2s ease;
+}
+.aiclvr-card-stack:hover {
+	box-shadow: 0 4px 14px rgba(27,36,48,0.1);
+}
+.aiclvr-card-flagship {
+	transition: box-shadow 0.2s ease;
+}
+.aiclvr-card-flagship:hover {
+	box-shadow: 0 8px 28px rgba(232,115,42,0.18);
+}
+.wp-element-button {
+	transition: transform 0.15s ease, opacity 0.15s ease, box-shadow 0.15s ease;
+}
+.wp-element-button:hover {
+	transform: translateY(-1px);
+	opacity: 0.92;
+}
+.aiclvr-card-stack {
+	background: #fff;
+	border-radius: 16px;
+	padding: 24px 32px;
+}
+.aiclvr-card-dark {
+	background: #25324A;
+	border-radius: 16px;
+	padding: 32px;
+	height: 100%;
+}
+.aiclvr-card-flagship {
+	background: #fff;
+	border-radius: 16px;
+	padding: 40px;
+	box-shadow: 0 4px 16px rgba(27,36,48,0.12);
+	border: 2px solid #E8732A;
+	height: 100%;
+}
+.aiclvr-pill {
+	display: inline-block;
+	background: #F1F3F6;
+	color: #2A3648;
+	border-radius: 999px;
+	padding: 6px 14px;
+	font-size: 13px;
+	font-weight: 600;
+	margin: 4px 6px 4px 0;
+}
+.aiclvr-pill-dark {
+	display: inline-block;
+	background: rgba(255,255,255,0.08);
+	color: #fff;
+	border-radius: 999px;
+	padding: 6px 14px;
+	font-size: 13px;
+	font-weight: 600;
+	margin: 4px 6px 4px 0;
+}
+.aiclvr-icon-badge {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 48px;
+	height: 48px;
+	border-radius: 12px;
+	background: #1B2430;
+	color: #fff;
+	font-size: 14px;
+	font-weight: 700;
+	letter-spacing: 0.5px;
+	margin-bottom: 16px;
+}
+.aiclvr-icon-badge-accent {
+	background: #E8732A;
+}
+.aiclvr-eyebrow {
+	display: inline-block;
+	text-transform: uppercase;
+	letter-spacing: 2px;
+	font-size: 12px;
+	font-weight: 700;
+	color: #E8732A;
+	margin-bottom: 12px;
+}
+.aiclvr-eyebrow-light {
+	color: #F8F9FB;
+	opacity: 0.85;
+}
+.aiclvr-status-ticker {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	font-size: 13px;
+	font-weight: 600;
+	color: rgba(255,255,255,0.85);
+	margin: 28px auto 0;
+	padding: 8px 16px;
+	background: rgba(255,255,255,0.06);
+	border: 1px solid rgba(255,255,255,0.12);
+	border-radius: 999px;
+	width: fit-content;
+}
+.site-title-wrap,
+.site-branding .site-title {
+	display: none;
+}
+.aiclvr-status-dot {
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: #22C55E;
+	display: inline-block;
+	flex-shrink: 0;
+}
+.aiclvr-note-box {
+	background: rgba(255,255,255,0.06);
+	border: 1px solid rgba(255,255,255,0.15);
+	border-radius: 12px;
+	padding: 20px 24px;
+	font-size: 14px;
+	color: rgba(255,255,255,0.8);
+}
+.aiclvr-category-tag {
+	font-size: 12px;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+	color: #E8732A;
+	display: block;
+	margin-bottom: 8px;
+}
+.aiclvr-category-tag-dark {
+	color: #FF9A5C;
+}
+.aiclvr-metric {
+	font-size: 28px;
+	font-weight: 800;
+	color: #E8732A;
+}
+.aiclvr-portrait img {
+	box-shadow: 0 8px 28px rgba(27,36,48,0.16);
+}
+
+/* Mobile drawer nav polish: brand mark at top + Contact styled as the drawer's CTA */
+.mobile-menu-container {
+	position: relative;
+	padding-top: 56px !important;
+}
+.mobile-menu-container::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 40px;
+	height: 40px;
+	background-image: url("http://localhost:8080/wp-content/uploads/2026/07/aiclvrcolabs-mark-150x150.png");
+	background-size: contain;
+	background-repeat: no-repeat;
+}
+#mobile-menu .nav-cta {
+	margin-top: 16px;
+	padding-top: 16px;
+	border-top: 1px solid rgba(255,255,255,0.12);
+}
+#mobile-menu .nav-cta a {
+	display: inline-block;
+	background: #E8732A;
+	color: #fff !important;
+	padding: 10px 22px;
+	border-radius: 8px;
+	font-weight: 600;
+}
+
